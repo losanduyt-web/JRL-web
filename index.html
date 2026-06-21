@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JRL - Losandu Batangalala</title>
+    <!-- Tailwind CSS for Modern Styling -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- AOS Library for Beautiful Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #0004ff, #8401ff, #ff0080);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-bg {
+            background: radial-gradient(circle at top right, rgba(99, 102, 241, 0.15), transparent),
+                        radial-gradient(circle at bottom left, rgba(236, 72, 153, 0.15), transparent);
+        }
+    </style>
+</head>
+<body class="bg-[#0f172a] text-slate-200 font-sans hero-bg antialiased">
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-[#0f172a]/80 border-b border-slate-800">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-3xl font-black tracking-wider text-white">J<span class="text-indigo-500">R</span>L</a>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium tracking-wide">
+                <a href="#about" class="hover:text-indigo-400 transition-colors">About Me</a>
+                <a href="#services" class="hover:text-indigo-400 transition-colors">Services</a>
+                <a href="#contact" class="hover:text-indigo-400 transition-colors">Contact</a>
+            </nav>
+            <a href="#contact" class="bg-indigo-600 hover:bg-indigo-500 text-white px-5 py-2 rounded-full text-sm font-semibold transition-all transform hover:scale-105 shadow-lg shadow-indigo-600/30">Let's Talk</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="min-h-[85vh] flex items-center justify-center text-center px-6">
+        <div class="max-w-3xl" data-aos="fade-up" data-aos-duration="1000">
+            <div class="inline-flex items-center gap-2 bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider mb-6">
+                <span class="w-2 h-2 rounded-full bg-indigo-400 animate-pulse"></span> Welcome To JRL
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-black mb-6">
+                Hi, I'm <span class="gradient-text">Losandu</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-400 mb-10 leading-relaxed">
+                මම වයස අවුරුදු 17ක ශිෂ්‍යයෙක්. මගේ <span class="text-white font-semibold">JRL</span> ව්‍යාපාරය හරහා මනෝවිද්‍යාත්මක ගැටලුවලට සහනයක් වගේම නවීන AI & Web Solutions එකම වහලක් යටින් ඔබට ලබා දෙනවා.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#services" class="bg-white text-slate-900 px-8 py-3.5 rounded-xl font-bold transition-all hover:bg-slate-200 shadow-xl">Our Services</a>
+                <a href="#contact" class="bg-slate-800 hover:bg-slate-700 text-white px-8 py-3.5 rounded-xl font-bold border border-slate-700 transition-all">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 border-t border-slate-800/60 bg-slate-900/30">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right" data-aos-duration="1000">
+                    <h2 class="text-3xl font-bold text- black mb-4">About Me & JRL</h2>
+                    <div class="w-16 h-3 bg-indigo-50 black mb-6"></div>
+                    <p class="text-slate-40 mb-4 leading-relaxed">
+                        මම ලොසඳු බටන්ගලල. දැනට අධ්‍යාපන කටයුතු සිදුකරන ගමන්ම, සමාජයට සහ ව්‍යාපාර ක්ෂේත්‍රයට අත්‍යවශ්‍යම සේවාවන් දෙකක් JRL හරහා මම ආරම්භ කළා.
+                    </p>
+                    <p class="text-slate-40 leading-black">
+                        මිනිසුන්ගේ මානසික සුවතාවය වෙනුවෙන් උපදෙස් ලබාදීම සහ වර්තමාන තාක්ෂණික ලෝකයට ගැළපෙන AI Solutions (Bots, AI Web Development) නිර්මාණය කිරීම මගේ ප්‍රධාන අරමුණයි.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-4" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="bg-slate-800/50 p-6 rounded-2xl border border-slate-700/50 text-center">
+                        <span class="text-3xl font-extrabold text-indigo-400 block mb-1">17</span>
+                        <span class="text-xs text-slate-400 uppercase tracking-wider">Years Old</span>
+                    </div>
+                    <div class="bg-slate-800/50 p-6 rounded-2xl border border-slate-700/50 text-center">
+                        <span class="text-3xl font-extrabold text-pink-400 block mb-1">Student</span>
+                        <span class="text-xs text-slate-400 uppercase tracking-wider">Entrepreneur</span>
+                    </div>
+                    <div class="bg-slate-800/50 p-6 rounded-2xl border border-slate-700/50 text-center col-span-2">
+                        <span class="text-xl font-bold text-white block mb-1">JRL Business</span>
+                        <span class="text-xs text-slate-400 uppercase tracking-wider">Mental Health & AI Tech</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 border-t border-slate-800/60">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">What We Do</h2>
+                <p class="text-slate-400">JRL ආයතනය මගින් ඔබට ලබාගත හැකි සේවාවන්</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- Service 1: Mental Health -->
+                <div class="bg-gradient-to-br from-slate-800/80 to-slate-950 p-8 rounded-3xl border border-slate-700/40 hover:border-pink-500/40 transition-all duration-300 shadow-xl group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-12 h-12 bg-pink-500/10 text-pink-400 rounded-xl flex items-center justify-center text-xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Mental & Family Health Support</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        ජීවිතයේ ඇතිවන විවිධ මානසික ගැටලු, පවුල් ප්‍රශ්න, සහ සෞඛ්‍යමය ගැටලු සඳහා නිසි මගපෙන්වීමක් සහ රහස්‍යභාවය සුරැකෙන පරිදි උපදේශන සේවාවන් ලබාදීම.
+                    </p>
+                </div>
+
+                <!-- Service 2: AI & Web Solutions -->
+                <div class="bg-gradient-to-br from-slate-800/80 to-slate-950 p-8 rounded-3xl border border-slate-700/40 hover:border-indigo-500/40 transition-all duration-300 shadow-xl group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 bg-indigo-500/10 text-indigo-400 rounded-xl flex items-center justify-center text-xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">thinking Solutions</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        addvice.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 border-t border-slate-800/60 bg-slate-900/20">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="bg-gradient-to-r from-indigo-900/40 to-pink-900/40 rounded-3xl border border-slate-700/50 p-8 md:p-12 text-center" data-aos="zoom-in" data-aos-duration="800">
+                <h2 class="text-3xl font-bold text-white mb-4">Start Your Journey With JRL</h2>
+                <p class="text-slate-300 mb-8 max-w-xl mx-auto text-sm md:text-base">
+                    ඔබට උපදේශනයක් අවශ්‍ය වුවත්, තාක්ෂණික විසඳුමක් (AI/Web) අවශ්‍ය වුවත්, පහත මාධ්‍ය ඔස්සේ ඕනෑම වෙලාවක මාව සම්බන්ධ කරගන්න පුළුවන්.
+                </p>
+                
+                <div class="grid sm:grid-cols-2 gap-4 max-w-xl mx-auto">
+                    <a href="tel:+94758026107" class="flex items-center justify-center gap-3 bg-slate-900/80 hover:bg-slate-900 text-white px-6 py-4 rounded-2xl border border-slate-700/60 transition-all group">
+                        <i class="fa-solid fa-phone text-indigo-400 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-sm font-semibold tracking-wide">+94 75 802 6107</span>
+                    </a>
+                    <a href="mailto:losanduYT@gmail.com" class="flex items-center justify-center gap-3 bg-slate-900/80 hover:bg-slate-900 text-white px-6 py-4 rounded-2xl border border-slate-700/60 transition-all group">
+                        <i class="fa-solid fa-envelope text-pink-400 group-hover:scale-110 transition-transform"></i>
+                        <span class="text-sm font-semibold tracking-wide">losanduYT@gmail.com</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-900 text-center text-xs text-slate-500">
+        <p>&copy; 2026 JRL. Built by Losandu Batangalala. All Rights Reserved.</p>
+    </footer>
+
+    <!-- AOS Animation Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true, // Animation repeats when scrolling up/down if false
+        });
+    </script>
+</body>
+</html>
